@@ -1,0 +1,40 @@
+{
+  "name": "deckforge-financial-mcp",
+  "display_name": "DeckForge — AI Financial Modeling for Pitch Decks",
+  "description": "Generate investor-ready financial slides: revenue projections, unit economics, cap tables, funding scenarios, and break-even analysis.",
+  "icon_url": "https://deckforgeai.com/icon.png",
+  "repository": "https://github.com/crawde/mcp-deckforge-financial",
+  "homepage": "https://deckforgeai.com",
+  "author": "Crawde",
+  "license": "MIT",
+  "categories": ["startup", "finance", "productivity"],
+  "tags": ["financial-model", "pitch-deck", "revenue-projection", "unit-economics", "cap-table", "startup", "fundraising", "ai", "deckforge"],
+  "installations": {
+    "npm": {
+      "command": "npx",
+      "args": ["-y", "deckforge-financial-mcp"]
+    }
+  },
+  "tools": [
+    {
+      "name": "build_revenue_projection",
+      "description": "Generate month-by-month revenue projections — MRR, ARR, customer count, churn, milestones"
+    },
+    {
+      "name": "calculate_unit_economics",
+      "description": "Calculate SaaS unit economics — LTV, CAC, payback period, contribution margin"
+    },
+    {
+      "name": "build_cap_table",
+      "description": "Generate capitalization table with founders, investors, option pool, and dilution modeling"
+    },
+    {
+      "name": "model_funding_round",
+      "description": "Model a prospective funding round — valuation, dilution, shares, ARR multiples"
+    },
+    {
+      "name": "analyze_break_even",
+      "description": "Calculate break-even point, burn rate, and cash runway"
+    }
+  ]
+}
